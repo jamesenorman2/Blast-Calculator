@@ -31,6 +31,9 @@ Build step `scripts/build-version.js` (Vercel) writes `version.json`.
   `auth.js`, the changeover tests, and `blast-tool` in `api/keepalive.js`. Task-Bubbles still needs the keep-alive.
 - Tests: `npm test` (no network; stand-ins in `test/helpers/`).
 
+## Links to James's other tools
+- Anything with `data-owner` is hidden until `auth.js` sees an administrator: the links at the foot of the calculator (handbook, stored documents, Noted, VDA Tool). Document links and ids stay in the handbook, never here.
+
 ## Deployment (always)
 - Vercel project: `blast-tool` (team `jamesenorman2s-projects`), linked to this GitHub repo.
 - Live domain: https://blast-tool-one.vercel.app

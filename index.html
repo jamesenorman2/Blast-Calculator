@@ -189,6 +189,10 @@ tr.miss td{opacity:.45}
 }
 #btUser{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);flex-wrap:wrap}
 #btUser button{font-size:12px;padding:3px 8px}
+.toollinks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:16px 16px 0;font-size:13px}
+.toollinks[hidden]{display:none}
+.toollinks a{color:var(--ink);text-decoration:none;padding:6px 0}
+.toollinks a:hover{text-decoration:underline}
 .made-by{text-align:center;color:var(--muted);font-size:12px;padding:16px 16px 24px}
 @media print{.made-by{display:block}}
 </style>
@@ -423,12 +427,13 @@ tr.miss td{opacity:.45}
     </details>
   </section>
 </main>
+<nav class="toollinks noprint" data-owner hidden aria-label="Linked"><a href="https://security-handbook.vercel.app/s/blast/" target="_blank" rel="noopener">Handbook: blast</a><a href="https://security-handbook.vercel.app/documents/#blast" target="_blank" rel="noopener">Stored documents</a><a href="https://jnote-omega.vercel.app/?q=blast" target="_blank" rel="noopener">My notes</a><a href="https://vda-tool.vercel.app/" target="_blank" rel="noopener">VDA Tool</a></nav>
 <footer class="made-by">Made by James Norman</footer>
 
 
 <script>
 "use strict";
-const APP_VERSION = '1.6.0'; // keep in sync with VERSION (the build fails if they differ)
+const APP_VERSION = '1.6.1'; // keep in sync with VERSION (the build fails if they differ)
 /* ================= Kingery-Bulmash engine (hemispherical surface burst, SI) ================= */
 // Each entry: [Zmin, Zmax, C0, C1, [K0..Kn]]  -> U = C0 + C1*log10(Z); log10(Y) = sum Ki U^i
 const KB = {
